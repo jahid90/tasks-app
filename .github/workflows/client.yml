@@ -36,5 +36,7 @@ jobs:
         run: npm i -g pnpm
       - name: Install the dependencies
         run: pnpm install --frozen-lockfile
+      - name: Run tests
+        run: CI=true pnpm run test
       - name: Run build
         run: pnpm run build
