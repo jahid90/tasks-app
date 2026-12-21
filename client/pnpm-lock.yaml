@@ -1,7 +1,7 @@
 lockfileVersion: 5.4
 
 specifiers:
-  '@babel/eslint-parser': 7.21.3
+  '@babel/eslint-parser': 7.29.20
   '@testing-library/jest-dom': 5.16.5
   '@testing-library/react': 13.4.0
   '@testing-library/user-event': 14.4.3
@@ -29,7 +29,7 @@ dependencies:
   web-vitals: 3.3.0
 
 devDependencies:
-  '@babel/eslint-parser': 7.21.3_eslint@8.36.0
+  '@babel/eslint-parser': 7.29.20_eslint@8.36.0
   '@testing-library/jest-dom': 5.16.5
   '@testing-library/react': 13.4.0_biqbaboplfbrettd7655fr4n2y
   '@testing-library/user-event': 14.4.3
@@ -93,31 +93,31 @@ packages:
       - supports-color
     dev: true
 
-  /@babel/eslint-parser/7.21.3_eslint@8.36.0:
-    resolution: {integrity: sha512-kfhmPimwo6k4P8zxNs8+T7yR44q1LdpsZdE1NkCsVlfiuTPRfnGgjaF8Qgug9q9Pou17u6wneYF0lDCZJATMFg==}
+  /@babel/eslint-parser/7.29.20_eslint@8.36.0:
+    resolution: {integrity: sha512-sGXWCjbl+EQqjZEiZ2td/8ENPf9gKDKWkBMYMK359KP4f3e2fDjmXoHI0bBQNGsgYVnGe3pmku8A5pMOxFpwag==}
     engines: {node: ^10.13.0 || ^12.13.0 || >=14.0.0}
     peerDependencies:
-      '@babel/core': '>=7.11.0'
-      eslint: ^7.5.0 || ^8.0.0
+      '@babel/core': ^7.11.0
+      eslint: ^7.5.0 || ^8.0.0 || ^9.0.0
     dependencies:
       '@nicolo-ribaudo/eslint-scope-5-internals': 5.1.1-v1
       eslint: 8.36.0
       eslint-visitor-keys: 2.1.0
-      semver: 6.3.0
+      semver: 6.3.2
     dev: true
 
-  /@babel/eslint-parser/7.21.3_p4g2p2jmzfp53u5upqjythq62e:
-    resolution: {integrity: sha512-kfhmPimwo6k4P8zxNs8+T7yR44q1LdpsZdE1NkCsVlfiuTPRfnGgjaF8Qgug9q9Pou17u6wneYF0lDCZJATMFg==}
+  /@babel/eslint-parser/7.29.20_p4g2p2jmzfp53u5upqjythq62e:
+    resolution: {integrity: sha512-sGXWCjbl+EQqjZEiZ2td/8ENPf9gKDKWkBMYMK359KP4f3e2fDjmXoHI0bBQNGsgYVnGe3pmku8A5pMOxFpwag==}
     engines: {node: ^10.13.0 || ^12.13.0 || >=14.0.0}
     peerDependencies:
-      '@babel/core': '>=7.11.0'
-      eslint: ^7.5.0 || ^8.0.0
+      '@babel/core': ^7.11.0
+      eslint: ^7.5.0 || ^8.0.0 || ^9.0.0
     dependencies:
       '@babel/core': 7.16.7
       '@nicolo-ribaudo/eslint-scope-5-internals': 5.1.1-v1
       eslint: 8.36.0
       eslint-visitor-keys: 2.1.0
-      semver: 6.3.0
+      semver: 6.3.2
     dev: true
 
   /@babel/generator/7.16.8:
@@ -4400,7 +4400,7 @@ packages:
         optional: true
     dependencies:
       '@babel/core': 7.16.7
-      '@babel/eslint-parser': 7.21.3_p4g2p2jmzfp53u5upqjythq62e
+      '@babel/eslint-parser': 7.29.20_p4g2p2jmzfp53u5upqjythq62e
       '@rushstack/eslint-patch': 1.1.0
       '@typescript-eslint/eslint-plugin': 5.12.0_6quzukgesw5xcx7ja7o7luhsvy
       '@typescript-eslint/parser': 5.12.0_eslint@8.36.0
@@ -8674,6 +8674,11 @@ packages:
 
   /semver/6.3.0:
     resolution: {integrity: sha512-b39TBaTSfV6yBrapU89p5fKekE2m/NwnDocOVruQFS1/veMgdzuPcnOM34M6CwxW8jH/lxEa5rBoDeUwu5HHTw==}
+    hasBin: true
+    dev: true
+
+  /semver/6.3.2:
+    resolution: {integrity: sha512-GYrCADwpu6yV5OAvchkQ27Z5wwMxWAEMg5NNWjyHh/5DboFFqbdbvYNIvZouQpxXyeMPoTOh0vdPYKlf0ZswdQ==}
     hasBin: true
     dev: true
 
