@@ -22,9 +22,12 @@ jobs:
         uses: actions/setup-java@v3
         with:
           java-version: "16"
-          distribution: "adopt"
+          distribution: "temurin"
       - name: Grant execute permission for gradlew
         run: chmod +x gradlew
+        working-directory: ./service
+      - name: Run tests with Gradle
+        run: ./gradlew test
         working-directory: ./service
       - name: Build with Gradle
         run: ./gradlew bootJar
