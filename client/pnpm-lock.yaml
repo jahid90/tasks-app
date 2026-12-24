@@ -12,9 +12,9 @@ specifiers:
   eslint-config-prettier: 10.2.0
   eslint-plugin-react: 7.32.2
   pretty-quick: 3.1.3
-  react: 18.3.1
+  react: 19.3.1
   react-bootstrap: 2.10.10
-  react-dom: 18.3.1
+  react-dom: 19.3.1
   react-scripts: 5.0.1
   uuid: 9.0.1
   web-vitals: 3.5.2
@@ -22,23 +22,23 @@ specifiers:
 dependencies:
   axios: 1.23.0
   bootstrap: 5.3.9
-  react: 18.3.1
-  react-bootstrap: 2.10.10_nnrd3gsncyragczmpvfhocinkq
-  react-dom: 18.3.1_react@18.3.1
+  react: 19.3.1
+  react-bootstrap: 2.10.10_f2n36xlxc25aoyqwd2vti3toze
+  react-dom: 19.3.1_react@19.3.1
   uuid: 9.0.1
   web-vitals: 3.5.2
 
 devDependencies:
   '@babel/eslint-parser': 8.1.8_eslint@8.57.1
   '@testing-library/jest-dom': 5.17.0
-  '@testing-library/react': 13.4.0_nnrd3gsncyragczmpvfhocinkq
+  '@testing-library/react': 13.4.0_f2n36xlxc25aoyqwd2vti3toze
   '@testing-library/user-event': 14.6.15
   eslint: 8.57.1
   eslint-config-airbnb: 19.0.4_gaqfewjgptqbru7lyxoqbi5q5q
   eslint-config-prettier: 10.2.0_eslint@8.57.1
   eslint-plugin-react: 7.32.2_eslint@8.57.1
   pretty-quick: 3.1.3
-  react-scripts: 5.0.1_eslint@8.57.1+react@18.3.1
+  react-scripts: 5.0.1_eslint@8.57.1+react@19.3.1
 
 packages:
 
@@ -1869,7 +1869,7 @@ packages:
     resolution: {integrity: sha512-P1st0aksCrn9sGZhp8GMYwBnQsbvAWsZAX44oXNNvLHGqAOcoVxmjZiohstwQ7SqKnbR47akdNi+uleWD8+g6A==}
     dev: false
 
-  /@react-aria/ssr/3.10.1_nnrd3gsncyragczmpvfhocinkq:
+  /@react-aria/ssr/3.10.1_f2n36xlxc25aoyqwd2vti3toze:
     resolution: {integrity: sha512-jn038/ZYmu6DpfXJ6r2U9zFFppjbc9wnApPJSCxao2RZVEqep4YyoniHSy8qv6V21/xyS4IV7W9a+X2jOjSuag==}
     engines: {node: '>= 12'}
     peerDependencies:
@@ -1877,14 +1877,14 @@ packages:
       react-dom: ^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1
     dependencies:
       '@swc/helpers': 0.5.24
-      react: 18.3.1
-      react-aria: 3.54.0_nnrd3gsncyragczmpvfhocinkq
-      react-dom: 18.3.1_react@18.3.1
+      react: 19.3.1
+      react-aria: 3.54.0_f2n36xlxc25aoyqwd2vti3toze
+      react-dom: 19.3.1_react@19.3.1
     transitivePeerDependencies:
       - '@types/react'
     dev: false
 
-  /@react-types/shared/3.37.1_react@18.3.1:
+  /@react-types/shared/3.37.1_react@19.3.1:
     resolution: {integrity: sha512-DLNmpRSXx9+D9c76yvwSiGKvQhFSpC+jKpDW1Eb6MSB9iyNKYVYMFPhjV4vRV6s84hHxjx/CMhSVeg0Z8ql7NA==}
     peerDependencies:
       '@types/react': ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
@@ -1893,28 +1893,28 @@ packages:
       '@types/react':
         optional: true
     dependencies:
-      react: 18.3.1
+      react: 19.3.1
     dev: false
 
-  /@restart/hooks/0.4.16_react@18.3.1:
+  /@restart/hooks/0.4.16_react@19.3.1:
     resolution: {integrity: sha512-f7aCv7c+nU/3mF7NWLtVVr0Ra80RqsO89hO72r+Y/nvQr5+q0UFGkocElTH6MJApvReVh6JHUFYn2cw1WdHF3w==}
     peerDependencies:
       react: '>=16.8.0'
     dependencies:
       dequal: 2.0.3
-      react: 18.3.1
+      react: 19.3.1
     dev: false
 
-  /@restart/hooks/0.5.1_react@18.3.1:
+  /@restart/hooks/0.5.1_react@19.3.1:
     resolution: {integrity: sha512-EMoH04NHS1pbn07iLTjIjgttuqb7qu4+/EyhAx27MHpoENcB2ZdSsLTNxmKD+WEPnZigo62Qc8zjGnNxoSE/5Q==}
     peerDependencies:
       react: '>=16.8.0'
     dependencies:
       dequal: 2.0.3
-      react: 18.3.1
+      react: 19.3.1
     dev: false
 
-  /@restart/ui/1.9.4_nnrd3gsncyragczmpvfhocinkq:
+  /@restart/ui/1.9.4_f2n36xlxc25aoyqwd2vti3toze:
     resolution: {integrity: sha512-N4C7haUc3vn4LTwVUPlkJN8Ach/+yIMvRuTVIhjilNHqegY60SGLrzud6errOMNJwSnmYFnt1J0H/k8FE3A4KA==}
     peerDependencies:
       react: '>=16.14.0'
@@ -1922,14 +1922,14 @@ packages:
     dependencies:
       '@babel/runtime': 7.29.20
       '@popperjs/core': 2.11.8
-      '@react-aria/ssr': 3.10.1_nnrd3gsncyragczmpvfhocinkq
-      '@restart/hooks': 0.5.1_react@18.3.1
+      '@react-aria/ssr': 3.10.1_f2n36xlxc25aoyqwd2vti3toze
+      '@restart/hooks': 0.5.1_react@19.3.1
       '@types/warning': 3.0.4
       dequal: 2.0.3
       dom-helpers: 5.2.1
-      react: 18.3.1
-      react-dom: 18.3.1_react@18.3.1
-      uncontrollable: 8.0.4_react@18.3.1
+      react: 19.3.1
+      react-dom: 19.3.1_react@19.3.1
+      uncontrollable: 8.0.4_react@19.3.1
       warning: 4.0.3
     transitivePeerDependencies:
       - '@types/react'
@@ -2156,7 +2156,7 @@ packages:
       redent: 3.0.0
     dev: true
 
-  /@testing-library/react/13.4.0_nnrd3gsncyragczmpvfhocinkq:
+  /@testing-library/react/13.4.0_f2n36xlxc25aoyqwd2vti3toze:
     resolution: {integrity: sha512-sXOGON+WNTh3MLE9rve97ftaZukN3oNf2KjDy7YTx6hcTO2uuLHuCGynMDhFwGw/jYf4OJ2Qk0i4i79qMNNkyw==}
     engines: {node: '>=12'}
     peerDependencies:
@@ -2166,8 +2166,8 @@ packages:
       '@babel/runtime': 7.18.9
       '@testing-library/dom': 8.11.2
       '@types/react-dom': 18.0.3
-      react: 18.3.1
-      react-dom: 18.3.1_react@18.3.1
+      react: 19.3.1
+      react-dom: 19.3.1_react@19.3.1
     dev: true
 
   /@testing-library/user-event/14.6.15:
@@ -8232,12 +8232,12 @@ packages:
       sisteransi: 1.0.5
     dev: true
 
-  /prop-types-extra/1.1.1_react@18.3.1:
+  /prop-types-extra/1.1.1_react@19.3.1:
     resolution: {integrity: sha512-59+AHNnHYCdiC+vMwY52WmvP5dM3QLeoumYuEyceQDi9aEhtwN9zIQ2ZNo25sMyXnbh32h+P1ezDsUpUH3JAew==}
     peerDependencies:
       react: '>=0.14.0'
     dependencies:
-      react: 18.3.1
+      react: 19.3.1
       react-is: 16.13.1
       warning: 4.0.3
     dev: false
@@ -8331,7 +8331,7 @@ packages:
       whatwg-fetch: 3.6.2
     dev: true
 
-  /react-aria/3.54.0_nnrd3gsncyragczmpvfhocinkq:
+  /react-aria/3.54.0_f2n36xlxc25aoyqwd2vti3toze:
     resolution: {integrity: sha512-i87UGNJbmto2Zz2ZNxWqnU1ajuR33K4FixxaYGl/BbkluBlllj0xRhz4S6F0+N5846NTbONquF0OytIaBeGQJA==}
     peerDependencies:
       '@types/react': ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
@@ -8344,17 +8344,17 @@ packages:
       '@internationalized/date': 3.12.4
       '@internationalized/number': 3.6.10
       '@internationalized/string': 3.2.10
-      '@react-types/shared': 3.37.1_react@18.3.1
+      '@react-types/shared': 3.37.1_react@19.3.1
       '@swc/helpers': 0.5.24
       aria-hidden: 1.2.6
       clsx: 2.1.1
-      react: 18.3.1
-      react-dom: 18.3.1_react@18.3.1
-      react-stately: 3.52.0_react@18.3.1
-      use-sync-external-store: 1.7.0_react@18.3.1
+      react: 19.3.1
+      react-dom: 19.3.1_react@19.3.1
+      react-stately: 3.52.0_react@19.3.1
+      use-sync-external-store: 1.7.0_react@19.3.1
     dev: false
 
-  /react-bootstrap/2.10.10_nnrd3gsncyragczmpvfhocinkq:
+  /react-bootstrap/2.10.10_f2n36xlxc25aoyqwd2vti3toze:
     resolution: {integrity: sha512-gMckKUqn8aK/vCnfwoBpBVFUGT9SVQxwsYrp9yDHt0arXMamxALerliKBxr1TPbntirK/HGrUAHYbAeQTa9GHQ==}
     peerDependencies:
       '@types/react': '>=16.14.8'
@@ -8365,19 +8365,19 @@ packages:
         optional: true
     dependencies:
       '@babel/runtime': 7.29.20
-      '@restart/hooks': 0.4.16_react@18.3.1
-      '@restart/ui': 1.9.4_nnrd3gsncyragczmpvfhocinkq
+      '@restart/hooks': 0.4.16_react@19.3.1
+      '@restart/ui': 1.9.4_f2n36xlxc25aoyqwd2vti3toze
       '@types/prop-types': 15.7.15
       '@types/react-transition-group': 4.4.12
       classnames: 2.5.1
       dom-helpers: 5.2.1
       invariant: 2.2.4
       prop-types: 15.8.1
-      prop-types-extra: 1.1.1_react@18.3.1
-      react: 18.3.1
-      react-dom: 18.3.1_react@18.3.1
-      react-transition-group: 4.4.5_nnrd3gsncyragczmpvfhocinkq
-      uncontrollable: 7.2.1_react@18.3.1
+      prop-types-extra: 1.1.1_react@19.3.1
+      react: 19.3.1
+      react-dom: 19.3.1_react@19.3.1
+      react-transition-group: 4.4.5_f2n36xlxc25aoyqwd2vti3toze
+      uncontrollable: 7.2.1_react@19.3.1
       warning: 4.0.3
     dev: false
 
@@ -8422,14 +8422,13 @@ packages:
       - vue-template-compiler
     dev: true
 
-  /react-dom/18.3.1_react@18.3.1:
-    resolution: {integrity: sha512-5m4nQKp+rZRb09LNH59GM4BxTh9251/ylbKIbpe7TpGxfJ+9kv6BLkLBXIjjspbgbnIBNqlI23tRnTWT0snUIw==}
+  /react-dom/19.3.1_react@19.3.1:
+    resolution: {integrity: sha512-Y0bARz53lhEC1NMCASs0/j+faB/zqt3R8hpvg1e8+61ZVJ4UL0UdC4cBbXfZMcIuhrfgeILTLe+ZeBCavQPtKQ==}
     peerDependencies:
-      react: ^18.3.1
+      react: ^19.3.1
     dependencies:
-      loose-envify: 1.4.0
-      react: 18.3.1
-      scheduler: 0.23.2
+      react: 19.3.1
+      scheduler: 0.28.0
 
   /react-error-overlay/6.0.11:
     resolution: {integrity: sha512-/6UZ2qgEyH2aqzYZgQPxEnz33NJ2gNsnHA2o5+o4wW9bLM/JYQitNP9xPhsXwC08hMMovfGe/8retsdDsczPRg==}
@@ -8451,7 +8450,7 @@ packages:
     engines: {node: '>=0.10.0'}
     dev: true
 
-  /react-scripts/5.0.1_eslint@8.57.1+react@18.3.1:
+  /react-scripts/5.0.1_eslint@8.57.1+react@19.3.1:
     resolution: {integrity: sha512-8VAmEm/ZAwQzJ+GOMLbBsTdDKOpuZh7RPs0UymvBR2vRk4iZWCskjbFnxqjrzoIvlNNRZ3QJFx6/qDSi6zSnaQ==}
     engines: {node: '>=14.0.0'}
     hasBin: true
@@ -8495,7 +8494,7 @@ packages:
       postcss-normalize: 10.0.1_g5rodlsip3qrcrpu3g3oohhdna
       postcss-preset-env: 7.4.1_postcss@8.4.6
       prompts: 2.4.2
-      react: 18.3.1
+      react: 19.3.1
       react-app-polyfill: 3.0.0
       react-dev-utils: 12.0.1_ilvdqor46o3t7b5bi2ibbzstt4
       react-refresh: 0.11.0
@@ -8548,7 +8547,7 @@ packages:
       - webpack-plugin-serve
     dev: true
 
-  /react-stately/3.52.0_react@18.3.1:
+  /react-stately/3.52.0_react@19.3.1:
     resolution: {integrity: sha512-Qubi31XB+08TlfpHY3H9U7SSGTOcCixvXcm2FsMhJzZdYgJDkVoEAOGPrVqgp+PX3Ohk2h3WWaTySX7HyhjW5Q==}
     peerDependencies:
       '@types/react': ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
@@ -8560,13 +8559,13 @@ packages:
       '@internationalized/date': 3.12.4
       '@internationalized/number': 3.6.10
       '@internationalized/string': 3.2.10
-      '@react-types/shared': 3.37.1_react@18.3.1
+      '@react-types/shared': 3.37.1_react@19.3.1
       '@swc/helpers': 0.5.24
-      react: 18.3.1
-      use-sync-external-store: 1.7.0_react@18.3.1
+      react: 19.3.1
+      use-sync-external-store: 1.7.0_react@19.3.1
     dev: false
 
-  /react-transition-group/4.4.5_nnrd3gsncyragczmpvfhocinkq:
+  /react-transition-group/4.4.5_f2n36xlxc25aoyqwd2vti3toze:
     resolution: {integrity: sha512-pZcd1MCJoiKiBR2NRxeCRg13uCXbydPnmB4EOeRrY7480qNWO8IIgQG6zlDkm6uRMsURXPuKq0GWtiM59a5Q6g==}
     peerDependencies:
       react: '>=16.6.0'
@@ -8576,15 +8575,13 @@ packages:
       dom-helpers: 5.2.1
       loose-envify: 1.4.0
       prop-types: 15.8.1
-      react: 18.3.1
-      react-dom: 18.3.1_react@18.3.1
+      react: 19.3.1
+      react-dom: 19.3.1_react@19.3.1
     dev: false
 
-  /react/18.3.1:
-    resolution: {integrity: sha512-wS+hAgJShR0KhEvPJArfuPVN1+Hz1t0Y6n5jLrGQbkb4urgPE/0Rve+1kMB1v/oWgHgm4WIcV+i7F2pTVj+2iQ==}
+  /react/19.3.1:
+    resolution: {integrity: sha512-QNhWdt7nrgVWWQG58QuGsAR3jv3Hbe4mb4vz7w2csnHavciZJgda1CPNaldF6eVxv90ud3jUXpKlHL69gO38yw==}
     engines: {node: '>=0.10.0'}
-    dependencies:
-      loose-envify: 1.4.0
 
   /readable-stream/2.3.7:
     resolution: {integrity: sha512-Ebho8K4jIbHAxnuxi7o42OrZgF/ZTNcsZj6nRKyUmkhLFq8CHItp/fy6hQZuZmP/n3yZ9VBUbp4zz/mX8hmYPw==}
@@ -8882,10 +8879,8 @@ packages:
       xmlchars: 2.2.0
     dev: true
 
-  /scheduler/0.23.2:
-    resolution: {integrity: sha512-UOShsPwz7NrMUqhR6t0hWjFduvOzbtv7toDH1/hIrfRNIDBnnBWd0CwJTGvTpngVlmwGCdP9/Zl/tVrDqcuYzQ==}
-    dependencies:
-      loose-envify: 1.4.0
+  /scheduler/0.28.0:
+    resolution: {integrity: sha512-juorfCmIkIw8tT+p5BXSm6PJjQF/ycEYmKyzURCIt/RaZIhL+PulbQ9Yu2z1HdOJDdqDTlxA1+xKBmHXJsczAw==}
 
   /schema-utils/2.7.0:
     resolution: {integrity: sha512-0ilKFI6QQF5nxDZLFn2dMjvc4hjg/Wkg7rHd3jK6/A4a1Hl9VFdQWvgB1UMGoU94pad1P/8N7fMcEnLnSiju8A==}
@@ -9664,7 +9659,7 @@ packages:
       which-boxed-primitive: 1.0.2
     dev: true
 
-  /uncontrollable/7.2.1_react@18.3.1:
+  /uncontrollable/7.2.1_react@19.3.1:
     resolution: {integrity: sha512-svtcfoTADIB0nT9nltgjujTi7BzVmwjZClOmskKu/E8FW9BXzg9os8OLr4f8Dlnk0rYWJIWr4wv9eKUXiQvQwQ==}
     peerDependencies:
       react: '>=15.0.0'
@@ -9672,16 +9667,16 @@ packages:
       '@babel/runtime': 7.29.20
       '@types/react': 17.0.38
       invariant: 2.2.4
-      react: 18.3.1
+      react: 19.3.1
       react-lifecycles-compat: 3.0.4
     dev: false
 
-  /uncontrollable/8.0.4_react@18.3.1:
+  /uncontrollable/8.0.4_react@19.3.1:
     resolution: {integrity: sha512-ulRWYWHvscPFc0QQXvyJjY6LIXU56f0h8pQFvhxiKk5V1fcI8gp9Ht9leVAhrVjzqMw0BgjspBINx9r6oyJUvQ==}
     peerDependencies:
       react: '>=16.14.0'
     dependencies:
-      react: 18.3.1
+      react: 19.3.1
     dev: false
 
   /unicode-canonical-property-names-ecmascript/2.0.0:
@@ -9744,12 +9739,12 @@ packages:
       punycode: 2.1.1
     dev: true
 
-  /use-sync-external-store/1.7.0_react@18.3.1:
+  /use-sync-external-store/1.7.0_react@19.3.1:
     resolution: {integrity: sha512-6L+EeigHMQhdaIPNIFUKwfWJSwWFQ8gJbJ2DLOs5sDIegTwR9fRxvnM3uciHKjIZhFz+KAv2emhWMRvDmMcY8A==}
     peerDependencies:
       react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
     dependencies:
-      react: 18.3.1
+      react: 19.3.1
     dev: false
 
   /util-deprecate/1.0.2:
