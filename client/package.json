@@ -9,7 +9,7 @@
     "react-bootstrap": "2.10.10",
     "react-dom": "18.3.1",
     "uuid": "9.0.1",
-    "web-vitals": "3.5.2"
+    "web-vitals": "6.2.3"
   },
   "devDependencies": {
     "@babel/eslint-parser": "8.1.8",

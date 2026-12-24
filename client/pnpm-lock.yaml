@@ -17,7 +17,7 @@ specifiers:
   react-dom: 18.3.1
   react-scripts: 5.0.1
   uuid: 9.0.1
-  web-vitals: 3.5.2
+  web-vitals: 6.2.3
 
 dependencies:
   axios: 1.23.0
@@ -26,7 +26,7 @@ dependencies:
   react-bootstrap: 2.10.10_nnrd3gsncyragczmpvfhocinkq
   react-dom: 18.3.1_react@18.3.1
   uuid: 9.0.1
-  web-vitals: 3.5.2
+  web-vitals: 6.2.3
 
 devDependencies:
   '@babel/eslint-parser': 8.1.8_eslint@8.57.1
@@ -9844,8 +9844,8 @@ packages:
       minimalistic-assert: 1.0.1
     dev: true
 
-  /web-vitals/3.5.2:
-    resolution: {integrity: sha512-c0rhqNcHXRkY/ogGDJQxZ9Im9D19hDihbzSQJrsioex+KnFgmMzBiy57Z1EjkhX/+OjyBpclDCzz2ITtjokFmg==}
+  /web-vitals/6.2.3:
+    resolution: {integrity: sha512-Dmy+vdO1UPMqXiAtZSNayhl4f794Bxfd94W4HIj2HlYtczEQfEOon969memlcpcHrTuOKLa5baFjX7WbgmOq+A==}
     dev: false
 
   /webidl-conversions/4.0.2:
