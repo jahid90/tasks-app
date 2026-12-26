@@ -16,7 +16,7 @@
     "@testing-library/jest-dom": "5.17.0",
     "@testing-library/react": "13.4.0",
     "@testing-library/user-event": "14.6.15",
-    "eslint": "8.57.1",
+    "eslint": "10.17.0",
     "eslint-config-airbnb": "19.0.4",
     "eslint-config-prettier": "10.2.0",
     "eslint-plugin-react": "7.32.2",
