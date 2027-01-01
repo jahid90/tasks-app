@@ -7,6 +7,16 @@
       "matchUpdateTypes": ["minor", "patch"],
       "matchCurrentVersion": "!/^0/",
       "automerge": true
+    },
+    {
+      "description": "Pin Java JDK to 16 matching CI until Gradle 9 and Docker migrations",
+      "matchPackageNames": ["java-jdk"],
+      "allowedVersions": "<17"
+    },
+    {
+      "description": "Pin Node.js to <=22 LTS matching CI",
+      "matchPackageNames": ["node", "docker.io/library/node"],
+      "allowedVersions": "<23"
     }
   ]
 }
